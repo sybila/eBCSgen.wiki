@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Model syntax](Model-syntax)
 * Tools
     * [Transition System generator](Transition-System-generator)
     * [Simulation](Simulation)
