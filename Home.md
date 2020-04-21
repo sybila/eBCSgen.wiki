@@ -10,17 +10,17 @@ The `BCSL` models format is specified [here](Model-syntax). The editing of the m
 
 The supported tools and **analysis methods** for valid `BCSL` models are:
 
-* Transition System generator - explicit [transition system](Labelled-Transition-System) generating in means of `DTMC`, stored in a JSON file
+* [Transition System generator](Transition-System-generator) - explicit Labelled Transition System generating in means of `DTMC`, stored in a JSON file
 * [Simulation](Simulation) - stochastic or deterministic simulation
 * [PCTL model checking](PCTL-Model-Checking)
 * [PCTL parameter synthesis](PCTL-Parameter-Synthesis)
-* [Static analysis](Static-Analysis)
-    * Non-reachability analysis
-    * Rule redundancy elimination
-    * Context based reduction
+* Static analysis
+    * [Non-reachability analysis](Non-reachability-analysis)
+    * [Rule redundancy elimination](Rule-redundancy-elimination)
+    * [Context based reduction](Context-based-reduction)
 
 The software supports tailor-made interactive **visualisation** of the most of analysis results:
 
-* Simulation plot - visualisation of the `.csv` time series produced by simulation
-* Transition system visualisation - generated transition system can be visualised with possible inspection of individual nodes and edges
-* Parameter synthesis plot - results of parameter synthesis can be visualised 
+* [Simulation plot](Simulation-plot) - visualisation of the `.csv` time series produced by simulation
+* [Transition system visualisation](Transition-system-visualisation) - generated transition system can be visualised with possible inspection of individual nodes and edges
+* [Parameter synthesis plot](Parameter-synthesis-plot) - results of parameter synthesis can be visualised 
