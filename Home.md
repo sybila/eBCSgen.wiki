@@ -8,7 +8,7 @@ To get started with the usage of eBCSgen, we recommend this [tutorial](https://w
 
 The `BCSL` models format is specified [here](Model-syntax). The editing of the model is enabled in a modified Ace editor with automatic syntax highlighting and syntax error messaging. This editor can be used directly in Galaxy platform.
 
-The supported tools and analysis methods for valid `BCSL` models are:
+The supported tools and **analysis methods** for valid `BCSL` models are:
 
 * Transition System generator - explicit [transition system](Labelled-Transition-System) generating in means of `DTMC`, stored in a JSON file
 * [Simulation](Simulation) - stochastic or deterministic simulation
@@ -19,7 +19,7 @@ The supported tools and analysis methods for valid `BCSL` models are:
     * Rule redundancy elimination
     * Context based reduction
 
-The software supports tailor-made interactive visualisation of the most of analysis results:
+The software supports tailor-made interactive **visualisation** of the most of analysis results:
 
 * Simulation plot - visualisation of the `.csv` time series produced by simulation
 * Transition system visualisation - generated transition system can be visualised with possible inspection of individual nodes and edges
