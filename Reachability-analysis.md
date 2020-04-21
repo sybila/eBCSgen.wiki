@@ -1,1 +1,0 @@
-python [AGENT] [state_space_file] [output_file]
