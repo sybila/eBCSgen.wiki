@@ -8,3 +8,7 @@
         * [Non-reachability analysis](Non-reachability-analysis)
         * [Rule redundancy elimination](Rule-redundancy-elimination)
         * [Context based reduction](Context-based-reduction)
+* Visualisation
+    * [Simulation plot](Simulation-plot)
+    * [Transition system visualisation](Transition-system-visualisation)
+    * [Parameter synthesis plot](Parameter-synthesis-plot)
