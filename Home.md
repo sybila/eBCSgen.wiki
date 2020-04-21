@@ -1,21 +1,26 @@
-**eBSCgen** is a tool for maintenance and analysis of Biochemical Space Language (`BCSL`) models. `BCSL` is a rule-based language with focus on the human-readability and compactness of the description. 
+**eBSCgen** is a tool for development and analysis of Biochemical Space Language (`BCSL`) models. `BCSL` is a rule-based language with focus on the human-readability and compactness of the description. 
 
-The tool is designed as a command line tool, but a user-friendly front-end is provided by an instance of [Galaxy Platform](https://usegalaxy.org/). All supported functionality is [available online](http://pithya.ics.muni.cz/galaxy) (among other tools developed by [Sybila team](https://sybila.fi.muni.cz/)).
+The tool is designed as a command line tool, but a user-friendly front-end is provided by an instance of [Galaxy Platform](https://galaxyproject.org/). All supported functionality is [available online](https://biodivine-vm.fi.muni.cz/galaxy/) (among other tools developed by [Sybila team](https://sybila.fi.muni.cz/)).
 
-The model file is specified [here](Model-syntax). The editing of the model is enabled in a modified Ace editor with automatic syntax highlighting and syntax error messaging. This editor can be used directly in Galaxy platform.
+To get started with the usage of eBCSgen, we recommend this [tutorial](https://www.fi.muni.cz/~xtrojak/files/papers/eBCSgen_tutorial.pdf).
 
-The supported analysis methods for a `BCSL` model are the following:
+---
+
+The `BCSL` models format is specified [here](Model-syntax). The editing of the model is enabled in a modified Ace editor with automatic syntax highlighting and syntax error messaging. This editor can be used directly in Galaxy platform.
+
+The supported tools and analysis methods for valid `BCSL` models are:
 
 * Transition System generator - explicit [transition system](Labelled-Transition-System) generating in means of `DTMC`, stored in a JSON file
-* Reachability Analysis - reachability analysis from the initial state
 * [Simulation](Simulation) - stochastic or deterministic simulation
+* [PCTL model checking](PCTL-Model-Checking)
+* [PCTL parameter synthesis](PCTL-Parameter-Synthesis)
 * [Static analysis](Static-Analysis)
     * Non-reachability analysis
     * Rule redundancy elimination
     * Context based reduction
-* [PCTL model checking](PCTL-Model-Checking)
 
-The software supports interactive visualisation of the most of output files
+The software supports tailor-made interactive visualisation of the most of analysis results:
 
 * Simulation plot - visualisation of the `.csv` time series produced by simulation
 * Transition system visualisation - generated transition system can be visualised with possible inspection of individual nodes and edges
+* Parameter synthesis plot - results of parameter synthesis can be visualised 
