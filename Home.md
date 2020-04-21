@@ -2,7 +2,7 @@
 
 The tool is designed as a command line tool, but a user-friendly front-end is provided by an instance of [Galaxy Platform](https://galaxyproject.org/). All supported functionality is [available online](https://biodivine-vm.fi.muni.cz/galaxy/) (among other tools developed by [Sybila team](https://sybila.fi.muni.cz/)).
 
-To get started with the usage of eBCSgen, we recommend this [tutorial](https://www.fi.muni.cz/~xtrojak/files/papers/eBCSgen_tutorial.pdf).
+To get started with the usage of Galaxy Platform and eBCSgen, we recommend this [tutorial](https://www.fi.muni.cz/~xtrojak/files/papers/eBCSgen_tutorial.pdf).
 
 ---
 
