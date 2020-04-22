@@ -49,3 +49,5 @@ which is JSON with the following structure:
     function of parameters.
 
   - **initial**: ID of the initial state.
+
+The transition system can be visualised as a network in an interactive chart called [Transition system visualisation](Transition-system-visualisation).
