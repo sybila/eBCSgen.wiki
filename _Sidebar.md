@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Model syntax](Model-syntax)
-* Tools
+* [Tools](Tools)
     * [Transition System generator](Transition-System-generator)
     * [Simulation](Simulation)
     * [PCTL model checking](PCTL-Model-Checking)
