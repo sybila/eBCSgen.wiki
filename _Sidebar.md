@@ -7,9 +7,6 @@
     * [PCTL parameter synthesis](PCTL-parameter-synthesis)
     * [Probability sampling](Probability-sampling)
     * [Static analysis](Static-analysis)
-        * [Non-reachability analysis](Non-reachability-analysis)
-        * [Rule redundancy elimination](Rule-redundancy-elimination)
-        * [Context based reduction](Context-based-reduction)
 * Visualisation
     * [Simulation plot](Simulation-plot)
     * [Transition system visualisation](Transition-system-visualisation)
