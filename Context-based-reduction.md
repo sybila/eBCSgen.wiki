@@ -1,1 +1,0 @@
-There might be cases when eliminating the context of the given BCSL model preserves some properties while making the analysis of the model simpler. This context elimination is enabled by changing all specified states of agents to unspecified.
