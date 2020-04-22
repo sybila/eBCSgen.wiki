@@ -25,7 +25,7 @@ step Galaxy tour showing how to use the tool can be found
     defined probability threshold. Then, an interval of allowed values
     has to be specified for each unknown parameter in the model,
     together forming parameter space. If PCTL formula does *not* have
-    defined probability threshold (i.e. starts with \(\mathtt{P=?}\)),
+    defined probability threshold (i.e. starts with `P=?`),
     the intervals should *not* be defined.
 
 ## Output specification
