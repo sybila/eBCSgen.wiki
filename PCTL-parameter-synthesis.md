@@ -43,3 +43,5 @@ for particular parametrisation. This result can be further analysed in [Probabil
 to regions where the given property is satisfied and violated. For some
 of the regions, the satisfiability might not be decided due to
 efficiency reasons.
+
+The Parameter Synthesis results stored in `.storm.regions` file can be visualised in [Parameter synthesis result visualisation](Parameter-synthesis-plot).
