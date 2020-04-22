@@ -1,7 +1,7 @@
 In this section, we describe how to generate a transition system from
 given BCSL model. Following the idea of using approximate models with
 discrete-time semantics, the obtained transition system is a Discrete
-Time Markov Chain (DTMC) or a parametric Markov Chain (pMC) \[7, 14\],
+Time Markov Chain (DTMC) or a parametric Markov Chain (pMC),
 depending on whether there are some parameters used in rule rates which
 do not have defined value in definitions. A step by step Galaxy tour
 showing how to use the tool can be found
@@ -9,7 +9,7 @@ showing how to use the tool can be found
 
 ## Input specification
 
-  - **Model file**: Selected model in BCSL language (see for details).
+  - **Model file**: Selected model in BCSL language (see [Model syntax](Model-syntax) for details).
 
   - **Bound** (optional): Bound represents the maximal multiplicity of
     any agent in any state. If not given, an optional bound is computed
