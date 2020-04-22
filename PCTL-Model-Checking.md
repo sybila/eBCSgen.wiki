@@ -9,7 +9,7 @@ tour showing how to use the tool can be found
 
 ## Input specification
 
-  - **Model file**: Selected model in BCSL language (see for details).
+  - **Model file**: Selected model in BCSL language (see [Model syntax](Model-syntax) for details).
 
   - **PCTL formula**: Given formula expressing property to be checked on
     the transition system of the given model.
