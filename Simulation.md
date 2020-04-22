@@ -9,7 +9,7 @@ variants of the tool.
 
 ## Input specification
 
-  - **Model file**: Selected model in BCSL language (see for details).
+  - **Model file**: Selected model in BCSL language (see [Model syntax](Model-syntax) for details).
 
   - **Choose simulation method:**
     
