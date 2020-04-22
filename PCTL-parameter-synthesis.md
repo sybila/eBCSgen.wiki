@@ -12,14 +12,14 @@ step Galaxy tour showing how to use the tool can be found
 
 ## Input specification
 
-  - **Model file**: Selected model in BCSL language (see for details).
+  - **Model file**: Selected model in BCSL language (see [Model syntax](Model-syntax) for details).
 
   - **PCTL formula**: Given formula expressing property to be used to
     perform parameter synthesis on the transition system of the given
     model.
 
   - **Bound**: Used to limit the size of generated transition system
-    (see for details).
+    (see [Transition System generator](Transition-System-generator) for details).
 
   - **Intervals**: Relevant only in the case when PCTL formula *has*
     defined probability threshold. Then, an interval of allowed values
