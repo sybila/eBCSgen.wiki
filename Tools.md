@@ -1,1 +1,1 @@
-All tools have a command line interface available in `Callables` directory. Run the tool with `-h` argument to learn about its arguments. For details, visit the Wiki page of individual tool.
+All tools have a command line interface available in `Callables` directory. Run the tool with `-h` argument to learn about its usage and arguments. For details, visit the Wiki page of individual tool.
