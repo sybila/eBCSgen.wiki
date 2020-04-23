@@ -18,7 +18,7 @@ variants of the tool.
         (due to the stochastic nature of the method).
     
       - For the **deterministic** simulation of the system, a set of
-        constructed ODEs is simulated. In this case, the **Volume** argument has to be filled in to deal with molecular counts in the initial state and**Time step** argument defining distance between two time points.
+        constructed ODEs is simulated. In this case, the **Volume** argument has to be filled in to deal with molecular counts in the initial state and **Time step** argument defining distance between two time points.
 
   - **Maximum simulation time**: specification of simulation time.
 
