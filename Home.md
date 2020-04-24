@@ -16,9 +16,6 @@ The supported tools and **analysis methods** for valid `BCSL` models are:
 * [PCTL parameter synthesis](PCTL-Parameter-Synthesis)
 * [Probability sampling](Probability-sampling)
 * [Static analysis](Static-analysis)
-    * Non-reachability analysis
-    * Rule redundancy elimination
-    * Context based reduction
 
 The software supports tailor-made interactive **visualisation** of the most of analysis results:
 
