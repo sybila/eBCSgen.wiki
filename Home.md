@@ -14,7 +14,7 @@ The supported tools and **analysis methods** for valid `BCSL` models are:
 * [Simulation](Simulation)
 * [PCTL model checking](PCTL-Model-Checking)
 * [PCTL parameter synthesis](PCTL-Parameter-Synthesis)
-* [Static analysis](Static analysis)
+* [Static analysis](Static-analysis)
     * Non-reachability analysis
     * Rule redundancy elimination
     * Context based reduction
