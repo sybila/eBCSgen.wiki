@@ -18,6 +18,7 @@ The supported tools and **analysis methods** for valid `BCSL` models are:
     * Non-reachability analysis
     * Rule redundancy elimination
     * Context based reduction
+* [Probability sampling](Probability-sampling)
 
 The software supports tailor-made interactive **visualisation** of the most of analysis results:
 
