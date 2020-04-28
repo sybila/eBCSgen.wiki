@@ -45,3 +45,25 @@ of the regions, the satisfiability might not be decided due to
 efficiency reasons.
 
 The Parameter Synthesis results stored in `.storm.regions` file can be visualised in [Parameter synthesis result visualisation](Parameter-synthesis-plot).
+
+---
+
+## Command line arguments
+
+```
+usage: ParameterSynthesis.py [-h] --model MODEL --output OUTPUT
+                             [--bound BOUND] --formula FORMULA
+                             [--region REGION] [--local_storm]
+
+Parameter synthesis
+
+required arguments:
+  --model MODEL
+  --output OUTPUT
+  --formula FORMULA
+
+optional arguments:
+  --bound BOUND
+  --region REGION
+  --local_storm
+```
