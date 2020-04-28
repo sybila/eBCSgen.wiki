@@ -24,3 +24,23 @@ some details about `Storm` model checker performance. Finally, the
 boolean or numerical result can be found as `Result (for initial
 states)`. Additionally, any errors `Storm` encountered are also shown in
 this file.
+
+---
+
+## Command line arguments
+
+```
+usage: ModelChecking.py [-h] --model MODEL --output OUTPUT [--bound BOUND]
+                        --formula FORMULA [--local_storm]
+
+Model checking
+
+required arguments:
+  --model MODEL
+  --output OUTPUT
+  --formula FORMULA
+
+optional arguments:
+  --bound BOUND
+  --local_storm
+```
