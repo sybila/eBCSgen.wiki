@@ -58,3 +58,22 @@ potential (if any) redundant rules.
 For Context based reduction method, the output is a `.bcs` model. In the
 output model, all states are absent, leaving only rules for complex
 formation and dissociation, production, and degradation.
+
+---
+
+## Command line arguments
+
+```
+usage: StaticAnalysis.py [-h] --model MODEL --output OUTPUT --method METHOD
+                         [--complex COMPLEX]
+
+Static analysis
+
+required arguments:
+  --model MODEL
+  --output OUTPUT
+  --method METHOD
+
+optional arguments:
+  --complex COMPLEX
+```
