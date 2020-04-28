@@ -51,3 +51,25 @@ which is JSON with the following structure:
   - **initial**: ID of the initial state.
 
 The transition system can be visualised as a network in an interactive chart called [Transition system visualisation](Transition-system-visualisation).
+
+---
+
+## Command line arguments
+
+```
+usage: GenerateTS.py [-h] --model MODEL --output OUTPUT
+                     [--transition_file TRANSITION_FILE] [--max_time MAX_TIME]
+                     [--max_size MAX_SIZE] [--bound BOUND]
+
+Transition system generating
+
+required arguments:
+  --model MODEL
+  --output OUTPUT
+
+optional arguments:
+  --transition_file TRANSITION_FILE
+  --max_time MAX_TIME
+  --max_size MAX_SIZE
+  --bound BOUND
+```
