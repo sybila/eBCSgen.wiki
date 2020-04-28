@@ -25,3 +25,24 @@ variants of the tool.
 ## Output specification
 
 Simulation tool generates time series with respect to each agent. The result is stored in a `.csv` file, where the first column represents time, and the rest of the columns store values of for individual agents. The simulation time series can be visualised in an interactive chart called [Simulation Plot](Simulation-plot).
+
+---
+
+## Command line arguments
+
+```
+usage: Simulation.py [-h] --model MODEL --output OUTPUT --deterministic
+                     DETERMINISTIC --runs RUNS --max_time MAX_TIME --volume
+                     VOLUME --step STEP
+
+Simulation
+
+required arguments:
+  --model MODEL
+  --output OUTPUT
+  --deterministic DETERMINISTIC
+  --runs RUNS
+  --max_time MAX_TIME
+  --volume VOLUME
+  --step STEP
+```
