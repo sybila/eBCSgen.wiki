@@ -1,5 +1,5 @@
 The **BCSL syntax validator** is available online on BioDivine server through an API on URL: 
-[https://biodivine-vm.fi.muni.cz/BCSLparser/](https://biodivine-vm.fi.muni.cz/BCSLparser/).
+[https://biodivine-vm.fi.muni.cz/BCSLparser/](https://biodivine-vm.fi.muni.cz/BCSLparser/). There are two available endpoints: `ping` and `parse`.
 
 ---
 
