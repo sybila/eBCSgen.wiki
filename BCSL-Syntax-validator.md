@@ -22,6 +22,7 @@ Used to validate syntax of given expression in BCSL. It is possible to specify s
 ```
 End point: parse
 Request type: POST
+
     data: 'start': string,  // starting point in the grammar; determines what kind of objects is passed in expression
           'expression': string  // the expression to be parsed
 
