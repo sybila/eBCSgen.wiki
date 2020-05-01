@@ -53,3 +53,7 @@ where obvious terminals such as names, constants and numbers are omitted for sim
 * `complex_name`, `compartment`, `s_name`, `a_name`, `param` - specified name (`("_"|letter) ("_"|letter|digit)*`)
 
 > Examples of BCSL models can be found in [Shared Libraries](https://biodivine-vm.fi.muni.cz/galaxy/library/list).
+
+---
+
+Note that the parser is available through an API online. The usage is explained [here](BCSL-Parser).
