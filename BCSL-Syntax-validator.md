@@ -24,6 +24,7 @@ End point: parse
 Request type: POST
     data: 'start': string,  // starting point in the grammar; determines what kind of objects is passed in expression
           'expression': string  // the expression to be parsed
+
 Response: returns JSON containing of form:
 
     'success': bool,
