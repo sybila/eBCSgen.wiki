@@ -28,8 +28,10 @@ Request type: POST
 Response: returns JSON containing of form:
 
     'success': bool,
+
 if the success is true, the provided expression is correct
 otherwise, expression contains an error defined in JSON by additional attributes:
+
     'line': int  // vertical position of error token
     'column': int  // horizontal position of error token
     'expected': set  // set of possibly correct token on this position
