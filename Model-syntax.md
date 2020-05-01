@@ -56,4 +56,4 @@ where obvious terminals such as names, constants and numbers are omitted for sim
 
 ---
 
-Note that the parser is available through an API online. The usage is explained [here](BCSL-Parser).
+Note that the parser is available through an API online. The usage is explained [here](BCSL-Syntax-validator).
