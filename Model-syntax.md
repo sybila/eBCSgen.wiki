@@ -25,7 +25,7 @@ sequence: (agent ".")* agent
 agent: atomic | structure
 structure: s_name "(" composition ")"
 composition: (atomic ",")* atomic?
-atomic: a_name "{" state "}" | a_name
+atomic: a_name "{" state "}"
 
 !state: (digit|letter|"+"|"-"|"*"|"_")+
 
