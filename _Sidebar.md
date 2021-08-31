@@ -3,6 +3,7 @@
 * [Tools](Tools)
     * [Transition System generator](Transition-System-generator)
     * [Simulation](Simulation)
+    * [CTL model checking](CTL-Model-Checking)
     * [PCTL model checking](PCTL-Model-Checking)
     * [PCTL parameter synthesis](PCTL-parameter-synthesis)
     * [Probability sampling](Probability-sampling)
