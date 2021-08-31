@@ -9,13 +9,10 @@ tour showing how to use the tool can be found
 
 ## Input specification
 
-  - **Model file**: Selected model in BCSL language (see [Model syntax](Model-syntax) for details).
+  - **TS file**: Generated transition system for the desired model (computed using [Transition System generator](Transition-System-generator))
 
   - **PCTL formula**: Given formula expressing property to be checked on
     the transition system of the given model.
-
-  - **Bound**: Used to limit he size of generated transition system (see
-    for details).
 
 ## Output specification
 
@@ -30,17 +27,18 @@ this file.
 ## Command line arguments
 
 ```
-usage: ModelChecking.py [-h] --model MODEL --output OUTPUT [--bound BOUND]
-                        --formula FORMULA [--local_storm]
+usage: PCTLModelChecking.py [-h] --transition_file TRANSITION_FILE 
+                                 --output OUTPUT 
+                                 --formula FORMULA 
+                                 [--local_storm]
 
 Model checking
 
 required arguments:
-  --model MODEL
+  --transition_file TRANSITION_FILE
   --output OUTPUT
   --formula FORMULA
 
 optional arguments:
-  --bound BOUND
   --local_storm
 ```
