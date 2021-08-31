@@ -12,6 +12,7 @@ The supported tools and **analysis methods** for valid `BCSL` models are:
 
 * [Transition System generator](Transition-System-generator)
 * [Simulation](Simulation)
+* [CTL model checking](CTL-Model-Checking)
 * [PCTL model checking](PCTL-Model-Checking)
 * [PCTL parameter synthesis](PCTL-Parameter-Synthesis)
 * [Probability sampling](Probability-sampling)
