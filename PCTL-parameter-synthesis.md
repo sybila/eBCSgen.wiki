@@ -12,14 +12,11 @@ step Galaxy tour showing how to use the tool can be found
 
 ## Input specification
 
-  - **Model file**: Selected model in BCSL language (see [Model syntax](Model-syntax) for details).
+  - **TS file**: Generated transition system for the desired model (computed using [Transition System generator](Transition-System-generator))
 
   - **PCTL formula**: Given formula expressing property to be used to
     perform parameter synthesis on the transition system of the given
     model.
-
-  - **Bound**: Used to limit the size of generated transition system
-    (see [Transition System generator](Transition-System-generator) for details).
 
   - **Intervals**: Relevant only in the case when PCTL formula *has*
     defined probability threshold. Then, an interval of allowed values
@@ -51,19 +48,20 @@ The Parameter Synthesis results stored in `.storm.regions` file can be visualise
 ## Command line arguments
 
 ```
-usage: ParameterSynthesis.py [-h] --model MODEL --output OUTPUT
-                             [--bound BOUND] --formula FORMULA
-                             [--region REGION] [--local_storm]
+usage: PCTLParameterSynthesis.py [-h] --transition_file TRANSITION_FILE 
+                                      --output OUTPUT 
+                                      --formula FORMULA
+                                      [--region REGION] 
+                                      [--local_storm]                        
 
 Parameter synthesis
 
 required arguments:
-  --model MODEL
+  --transition_file TRANSITION_FILE
   --output OUTPUT
   --formula FORMULA
 
 optional arguments:
-  --bound BOUND
   --region REGION
   --local_storm
 ```
