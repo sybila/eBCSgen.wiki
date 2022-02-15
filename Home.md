@@ -17,6 +17,7 @@ The supported tools and **analysis methods** for valid `BCSL` models are:
 * [PCTL parameter synthesis](PCTL-Parameter-Synthesis)
 * [Probability sampling](Probability-sampling)
 * [Static analysis](Static-analysis)
+* [SBML export](SBML-export)
 
 The software supports tailor-made interactive **visualisation** of the most of analysis results:
 
